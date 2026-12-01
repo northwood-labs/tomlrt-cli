@@ -17,6 +17,6 @@
     "@ast-grep/lang-rust": "^0.0.7",
     "@ast-grep/lang-scala": "^0.0.7",
     "@ast-grep/lang-swift": "^0.0.8",
-    "@ast-grep/napi": "^0.51.0"
+    "@ast-grep/napi": "^0.51.3"
   }
 }
