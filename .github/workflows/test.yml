@@ -32,7 +32,7 @@ jobs:
     steps:
       # @config-manager:start harden-runner
       - name: Harden Runner
-        uses: step-security/harden-runner@46b06cea07f9e64621fdf066ba77ac6915163d43 # v2.22.3
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
         # @config-manager:end harden-runner
         # @config-manager:start step-security-hosts
         with:
@@ -174,7 +174,7 @@ jobs:
       # @config-manager:end workflow-clone
 
       - name: Install uv with all available options
-        uses: step-security/setup-uv@7e018fee7f2f085a7d0e76b2ae75727698cd887e # v10.3.0
+        uses: step-security/setup-uv@b49aac5576b90039e3e427495dda1a21aba6aaec # v10.3.3
         with:
           resolution-strategy: "highest"
           activate-environment: "true"
